@@ -1,0 +1,519 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A001 /* DayCloseApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001 /* DayCloseApp.swift */; };
+		A002 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F002 /* AppDelegate.swift */; };
+		A003 /* StatusBarController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F003 /* StatusBarController.swift */; };
+		A004 /* PopoverRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F004 /* PopoverRootView.swift */; };
+		A005 /* TodayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F005 /* TodayView.swift */; };
+		A006 /* TaskRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F006 /* TaskRowView.swift */; };
+		A007 /* AddTaskView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F007 /* AddTaskView.swift */; };
+		A008 /* UnfinishedView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F008 /* UnfinishedView.swift */; };
+		A009 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F009 /* SettingsView.swift */; };
+		A010 /* CoreDataStack.swift in Sources */ = {isa = PBXBuildFile; fileRef = F010 /* CoreDataStack.swift */; };
+		A011 /* EncryptedStringTransformer.swift in Sources */ = {isa = PBXBuildFile; fileRef = F011 /* EncryptedStringTransformer.swift */; };
+		A012 /* KeychainManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F012 /* KeychainManager.swift */; };
+		A013 /* DCUserPreferencesManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F013 /* DCUserPreferencesManager.swift */; };
+		A014 /* EventKitSyncCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = F014 /* EventKitSyncCoordinator.swift */; };
+		A015 /* SleepInferenceEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = F015 /* SleepInferenceEngine.swift */; };
+		A016 /* NotificationScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = F016 /* NotificationScheduler.swift */; };
+		A017 /* NotificationDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F017 /* NotificationDelegate.swift */; };
+		A018 /* ActivityScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = F018 /* ActivityScheduler.swift */; };
+		A019 /* NightlyProcessor.swift in Sources */ = {isa = PBXBuildFile; fileRef = F019 /* NightlyProcessor.swift */; };
+		A020 /* Date+Helpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = F020 /* Date+Helpers.swift */; };
+		A021 /* EKReminder+DCTask.swift in Sources */ = {isa = PBXBuildFile; fileRef = F021 /* EKReminder+DCTask.swift */; };
+		A022 /* DayCloseModel.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = F022 /* DayCloseModel.xcdatamodeld */; };
+		A023 /* CompletedView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F023 /* CompletedView.swift */; };
+		AF01 /* EventKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FF01 /* EventKit.framework */; };
+		AF02 /* HealthKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FF02 /* HealthKit.framework */; };
+		AF03 /* UserNotifications.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FF03 /* UserNotifications.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		F001 /* DayCloseApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayCloseApp.swift; sourceTree = "<group>"; };
+		F002 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		F003 /* StatusBarController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusBarController.swift; sourceTree = "<group>"; };
+		F004 /* PopoverRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PopoverRootView.swift; sourceTree = "<group>"; };
+		F005 /* TodayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayView.swift; sourceTree = "<group>"; };
+		F006 /* TaskRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskRowView.swift; sourceTree = "<group>"; };
+		F007 /* AddTaskView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddTaskView.swift; sourceTree = "<group>"; };
+		F008 /* UnfinishedView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UnfinishedView.swift; sourceTree = "<group>"; };
+		F009 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		F010 /* CoreDataStack.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreDataStack.swift; sourceTree = "<group>"; };
+		F011 /* EncryptedStringTransformer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EncryptedStringTransformer.swift; sourceTree = "<group>"; };
+		F012 /* KeychainManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainManager.swift; sourceTree = "<group>"; };
+		F013 /* DCUserPreferencesManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DCUserPreferencesManager.swift; sourceTree = "<group>"; };
+		F014 /* EventKitSyncCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventKitSyncCoordinator.swift; sourceTree = "<group>"; };
+		F015 /* SleepInferenceEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SleepInferenceEngine.swift; sourceTree = "<group>"; };
+		F016 /* NotificationScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationScheduler.swift; sourceTree = "<group>"; };
+		F017 /* NotificationDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationDelegate.swift; sourceTree = "<group>"; };
+		F018 /* ActivityScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActivityScheduler.swift; sourceTree = "<group>"; };
+		F019 /* NightlyProcessor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NightlyProcessor.swift; sourceTree = "<group>"; };
+		F020 /* Date+Helpers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Date+Helpers.swift"; sourceTree = "<group>"; };
+		F021 /* EKReminder+DCTask.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "EKReminder+DCTask.swift"; sourceTree = "<group>"; };
+		F022 /* DayCloseModel.xcdatamodeld */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = DayCloseModel.xcdatamodeld; sourceTree = "<group>"; };
+		F023 /* CompletedView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompletedView.swift; sourceTree = "<group>"; };
+		FAPP /* DayClose.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DayClose.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FF01 /* EventKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = EventKit.framework; path = System/Library/Frameworks/EventKit.framework; sourceTree = SDKROOT; };
+		FF02 /* HealthKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = HealthKit.framework; path = System/Library/Frameworks/HealthKit.framework; sourceTree = SDKROOT; };
+		FF03 /* UserNotifications.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UserNotifications.framework; path = System/Library/Frameworks/UserNotifications.framework; sourceTree = SDKROOT; };
+		FPLIST /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		BPFR /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AF01 /* EventKit.framework in Frameworks */,
+				AF02 /* HealthKit.framework in Frameworks */,
+				AF03 /* UserNotifications.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		GBG /* Background */ = {
+			isa = PBXGroup;
+			children = (
+				F018 /* ActivityScheduler.swift */,
+				F019 /* NightlyProcessor.swift */,
+			);
+			path = Background;
+			sourceTree = "<group>";
+		};
+		GDATA /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				F010 /* CoreDataStack.swift */,
+				F011 /* EncryptedStringTransformer.swift */,
+				F012 /* KeychainManager.swift */,
+				F013 /* DCUserPreferencesManager.swift */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		GEXT /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				F020 /* Date+Helpers.swift */,
+				F021 /* EKReminder+DCTask.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		GFRAMEWORKS /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				FF01 /* EventKit.framework */,
+				FF02 /* HealthKit.framework */,
+				FF03 /* UserNotifications.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		GMAIN /* DayClose */ = {
+			isa = PBXGroup;
+			children = (
+				F001 /* DayCloseApp.swift */,
+				F002 /* AppDelegate.swift */,
+				FPLIST /* Info.plist */,
+				GMENUBAR /* MenuBar */,
+				GVIEWS /* Views */,
+				GMODELS /* Models */,
+				GDATA /* Data */,
+				GSYNC /* Sync */,
+				GSLEEP /* Sleep */,
+				GNOTIF /* Notifications */,
+				GBG /* Background */,
+				GEXT /* Extensions */,
+			);
+			path = DayClose;
+			sourceTree = "<group>";
+		};
+		GMENUBAR /* MenuBar */ = {
+			isa = PBXGroup;
+			children = (
+				F003 /* StatusBarController.swift */,
+				F004 /* PopoverRootView.swift */,
+			);
+			path = MenuBar;
+			sourceTree = "<group>";
+		};
+		GMODELS /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				F022 /* DayCloseModel.xcdatamodeld */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		GNOTIF /* Notifications */ = {
+			isa = PBXGroup;
+			children = (
+				F016 /* NotificationScheduler.swift */,
+				F017 /* NotificationDelegate.swift */,
+			);
+			path = Notifications;
+			sourceTree = "<group>";
+		};
+		GPRODUCTS /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FAPP /* DayClose.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		GROOT = {
+			isa = PBXGroup;
+			children = (
+				GMAIN /* DayClose */,
+				GFRAMEWORKS /* Frameworks */,
+				GPRODUCTS /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		GSLEEP /* Sleep */ = {
+			isa = PBXGroup;
+			children = (
+				F015 /* SleepInferenceEngine.swift */,
+			);
+			path = Sleep;
+			sourceTree = "<group>";
+		};
+		GSYNC /* Sync */ = {
+			isa = PBXGroup;
+			children = (
+				F014 /* EventKitSyncCoordinator.swift */,
+			);
+			path = Sync;
+			sourceTree = "<group>";
+		};
+		GVIEWS /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				F005 /* TodayView.swift */,
+				F006 /* TaskRowView.swift */,
+				F007 /* AddTaskView.swift */,
+				F008 /* UnfinishedView.swift */,
+				F009 /* SettingsView.swift */,
+				F023 /* CompletedView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		TTARGET /* DayClose */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BCLAPP /* Build configuration list for PBXNativeTarget "DayClose" */;
+			buildPhases = (
+				BPSRC /* Sources */,
+				BPFR /* Frameworks */,
+				BPRES /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DayClose;
+			productInstallPath = "$(HOME)/Applications";
+			productName = DayClose;
+			productReference = FAPP /* DayClose.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		PPROJ /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					TTARGET = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = BCLPROJ /* Build configuration list for PBXProject "DayClose" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = GROOT;
+			productRefGroup = GPRODUCTS /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				TTARGET /* DayClose */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		BPRES /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		BPSRC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A001 /* DayCloseApp.swift in Sources */,
+				A002 /* AppDelegate.swift in Sources */,
+				A003 /* StatusBarController.swift in Sources */,
+				A004 /* PopoverRootView.swift in Sources */,
+				A005 /* TodayView.swift in Sources */,
+				A006 /* TaskRowView.swift in Sources */,
+				A007 /* AddTaskView.swift in Sources */,
+				A008 /* UnfinishedView.swift in Sources */,
+				A009 /* SettingsView.swift in Sources */,
+				A023 /* CompletedView.swift in Sources */,
+				A010 /* CoreDataStack.swift in Sources */,
+				A011 /* EncryptedStringTransformer.swift in Sources */,
+				A012 /* KeychainManager.swift in Sources */,
+				A013 /* DCUserPreferencesManager.swift in Sources */,
+				A014 /* EventKitSyncCoordinator.swift in Sources */,
+				A015 /* SleepInferenceEngine.swift in Sources */,
+				A016 /* NotificationScheduler.swift in Sources */,
+				A017 /* NotificationDelegate.swift in Sources */,
+				A018 /* ActivityScheduler.swift in Sources */,
+				A019 /* NightlyProcessor.swift in Sources */,
+				A020 /* Date+Helpers.swift in Sources */,
+				A021 /* EKReminder+DCTask.swift in Sources */,
+				A022 /* DayCloseModel.xcdatamodeld in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		BCDBG /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_CYCLE = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = N73ARLALBU;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		BCREL /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_CYCLE = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = N73ARLALBU;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		BCTDBG /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = DayClose/DayClose.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = DayClose/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.usingh.DayClose;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		BCTREL /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = DayClose/DayClose.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = DayClose/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.usingh.DayClose;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		BCLAPP /* Build configuration list for PBXNativeTarget "DayClose" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BCTDBG /* Debug */,
+				BCTREL /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BCLPROJ /* Build configuration list for PBXProject "DayClose" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BCDBG /* Debug */,
+				BCREL /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = PPROJ /* Project object */;
+}

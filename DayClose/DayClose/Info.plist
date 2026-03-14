@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- Hides the app from the Dock and app switcher — menu bar only -->
+    <key>LSUIElement</key>
+    <true/>
+
+    <!-- Permission descriptions shown to the user by macOS -->
+    <key>NSRemindersUsageDescription</key>
+    <string>DayClose reads your Apple Reminders to show and track tasks. Nothing leaves your Mac.</string>
+
+    <key>NSHealthShareUsageDescription</key>
+    <string>DayClose uses your sleep data to time the evening digest before you go to bed. Sleep data is never stored or transmitted.</string>
+
+    <!-- App Transport Security: block all network requests -->
+    <key>NSAppTransportSecurity</key>
+    <dict>
+        <key>NSAllowsArbitraryLoads</key>
+        <false/>
+    </dict>
+
+    <key>CFBundleDisplayName</key>
+    <string>DayClose</string>
+
+    <key>CFBundleShortVersionString</key>
+    <string>1.0.0</string>
+
+    <key>CFBundleVersion</key>
+    <string>1</string>
+
+    <key>CFBundleIdentifier</key>
+    <string>com.usingh.DayClose</string>
+
+    <key>NSPrincipalClass</key>
+    <string>NSApplication</string>
+
+    <key>NSHighResolutionCapable</key>
+    <true/>
+</dict>
+</plist>
