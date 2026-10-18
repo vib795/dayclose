@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1A1F3C"/>
+      <stop offset="100%" stop-color="#0D1120"/>
+    </linearGradient>
+    <linearGradient id="sunGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF8C42"/>
+      <stop offset="100%" stop-color="#E05C1A"/>
+    </linearGradient>
+    <linearGradient id="checkGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#A8D8A8"/>
+      <stop offset="100%" stop-color="#5CB85C"/>
+    </linearGradient>
+    <clipPath id="horizonClip">
+      <rect x="0" y="268" width="512" height="244"/>
+    </clipPath>
+  </defs>
+
+  <!-- Background rounded square -->
+  <rect width="512" height="512" rx="110" ry="110" fill="url(#bgGrad)"/>
+
+  <!-- Horizon line -->
+  <line x1="80" y1="308" x2="432" y2="308" stroke="#2A3060" stroke-width="2"/>
+
+  <!-- Setting sun (half visible above horizon) -->
+  <circle cx="256" cy="308" r="88" fill="url(#sunGrad)" opacity="0.95"/>
+  <!-- Hide the lower half of the sun below horizon -->
+  <rect x="80" y="308" width="352" height="88" fill="url(#bgGrad)"/>
+
+  <!-- Sun rays -->
+  <g stroke="#FF8C42" stroke-width="5" stroke-linecap="round" opacity="0.7">
+    <!-- Left rays -->
+    <line x1="148" y1="274" x2="124" y2="258"/>
+    <line x1="164" y1="248" x2="148" y2="220"/>
+    <line x1="192" y1="228" x2="184" y2="198"/>
+    <!-- Right rays -->
+    <line x1="364" y1="274" x2="388" y2="258"/>
+    <line x1="348" y1="248" x2="364" y2="220"/>
+    <line x1="320" y1="228" x2="328" y2="198"/>
+    <!-- Top ray -->
+    <line x1="256" y1="214" x2="256" y2="184"/>
+  </g>
+
+  <!-- Checkmark (bold, centered in upper sun area) -->
+  <polyline
+    points="206,294 242,332 314,258"
+    fill="none"
+    stroke="url(#checkGrad)"
+    stroke-width="22"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Ground / bottom strip subtle glow -->
+  <rect x="80" y="306" width="352" height="4" rx="2" fill="#2A3060" opacity="0.8"/>
+
+  <!-- Stars (small dots in top area) -->
+  <g fill="white" opacity="0.5">
+    <circle cx="120" cy="100" r="2.5"/>
+    <circle cx="178" cy="70"  r="1.8"/>
+    <circle cx="340" cy="88"  r="2.2"/>
+    <circle cx="400" cy="60"  r="1.5"/>
+    <circle cx="430" cy="130" r="2"/>
+    <circle cx="90"  cy="155" r="1.5"/>
+    <circle cx="460" cy="185" r="1.8"/>
+  </g>
+</svg>

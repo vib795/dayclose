@@ -33,3 +33,6 @@ Podfile.lock
 # Distribution
 *.dmg
 release/
+
+# Local-only docs (do not publish)
+DMG_RELEASE_INSTRUCTIONS.md
